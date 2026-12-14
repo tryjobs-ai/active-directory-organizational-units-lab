@@ -2,6 +2,8 @@
 
 Deploy a fresh Active Directory forest in your own Azure subscription. Then use Active Directory Users and Computers to build an organizational unit (OU) hierarchy for a fictional company. A PowerShell script checks the hierarchy you create.
 
+Looking to move beyond help desk? Get early access to Jobs AI at [tryjobs.work](https://tryjobs.work).
+
 ## 1. Deploy Active Directory
 
 You need an Azure subscription with permission to manage a resource group, Windows VM, networking resources, and VM Run Command. Install Terraform 1.7 or later and Azure CLI locally. You'll also need a Remote Desktop client and your current public IPv4 address.
