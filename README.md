@@ -1,4 +1,4 @@
-# Lab 20 — Build an Active Directory OU structure
+# Active Directory Organizational Units Lab
 
 Deploy a fresh Active Directory forest in your own Azure subscription. Then use Active Directory Users and Computers to build an organizational unit (OU) hierarchy for a fictional company. A PowerShell script checks the hierarchy you create.
 
